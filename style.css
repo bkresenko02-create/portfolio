@@ -1,0 +1,357 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    background:#f5f1eb;
+
+    color:#222;
+
+    font-family:'Inter',sans-serif;
+
+    overflow-x:hidden;
+}
+
+/* HEADER */
+
+.header{
+
+    padding:35px 8%;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+}
+
+.logo{
+
+    width:280px;
+
+    border-radius:24px;
+
+    display:block;
+}
+
+/* SMALL PHOTO */
+
+.small-photo{
+
+    width:170px;
+
+    height:220px;
+
+    border-radius:28px;
+
+    object-fit:cover;
+
+    border:4px solid #efe6dc;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* MAIN */
+
+.main-section{
+
+    display:grid;
+
+    grid-template-columns:
+    350px 1fr;
+
+    gap:90px;
+
+    padding:20px 8% 120px;
+}
+
+/* LEFT */
+
+.info-card{
+
+    background:#faf7f3;
+
+    border:1px solid #d7cfc7;
+
+    border-radius:35px;
+
+    padding:35px;
+}
+
+.info-card h3{
+
+    font-size:42px;
+
+    margin-bottom:25px;
+
+    font-family:
+    'Cormorant Garamond',
+    serif;
+
+    font-weight:600;
+}
+
+.info-card p{
+
+    font-size:20px;
+
+    line-height:1.9;
+
+    margin-bottom:24px;
+
+    color:#555;
+}
+
+/* CONTACTS */
+
+.contacts{
+
+    margin-top:35px;
+
+    background:#faf7f3;
+
+    border:1px solid #d7cfc7;
+
+    border-radius:35px;
+
+    padding:35px;
+}
+
+.contacts h3{
+
+    font-size:42px;
+
+    margin-bottom:25px;
+
+    font-family:
+    'Cormorant Garamond',
+    serif;
+
+    font-weight:600;
+}
+
+.contacts p{
+
+    font-size:20px;
+
+    margin-bottom:16px;
+}
+
+/* RIGHT */
+
+.right-side h1{
+
+    font-size:82px;
+
+    white-space:nowrap;
+
+    margin-bottom:50px;
+
+    font-family:
+    'Cormorant Garamond',
+    serif;
+
+    font-weight:600;
+
+    letter-spacing:4px;
+}
+
+/* ABOUT */
+
+.about-box{
+
+    max-width:760px;
+
+    padding:45px;
+
+    background:#faf7f3;
+
+    border:1px solid #d8cfc6;
+
+    border-radius:35px;
+}
+
+.about-box p{
+
+    font-size:28px;
+
+    line-height:1.9;
+
+    margin-bottom:24px;
+
+    color:#3f3f3f;
+}
+
+.hello{
+
+    font-family:
+    'Marck Script',
+    cursive;
+
+    font-size:54px !important;
+
+    color:#a08767;
+
+    margin-bottom:30px;
+}
+
+/* SKILLS */
+
+.skills{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:18px;
+
+    margin-top:45px;
+}
+
+.skills span{
+
+    padding:16px 24px;
+
+    border-radius:50px;
+
+    border:1px solid #d1c7bd;
+
+    background:#faf7f3;
+
+    font-size:17px;
+
+    transition:0.3s ease;
+}
+
+.skills span:hover{
+
+    background:#ece2d8;
+
+    transform:translateY(-4px);
+}
+
+/* PORTFOLIO */
+
+.portfolio{
+
+    padding:0 8% 120px;
+}
+
+.portfolio h2{
+
+    text-align:center;
+
+    font-size:72px;
+
+    margin-bottom:70px;
+
+    font-family:
+    'Cormorant Garamond',
+    serif;
+
+    font-weight:600;
+
+    letter-spacing:3px;
+}
+
+/* GALLERY */
+
+.gallery{
+
+    columns:3 320px;
+
+    column-gap:25px;
+}
+
+.gallery img{
+
+    width:100%;
+
+    margin-bottom:25px;
+
+    border-radius:28px;
+
+    display:block;
+
+    transition:0.5s ease;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,0.08);
+}
+
+.gallery img:hover{
+
+    transform:
+    translateY(-6px)
+    scale(1.02);
+}
+
+/* MOBILE */
+
+@media(max-width:1000px){
+
+    .main-section{
+
+        grid-template-columns:1fr;
+    }
+
+    .header{
+
+        flex-direction:column;
+
+        gap:25px;
+    }
+
+    .right-side h1{
+
+        font-size:62px;
+    }
+
+    .about-box p{
+
+        font-size:22px;
+    }
+}
+
+@media(max-width:768px){
+
+    .logo{
+
+        width:220px;
+    }
+
+    .small-photo{
+
+        width:110px;
+
+        height:110px;
+    }
+
+    .portfolio h2{
+
+        font-size:46px;
+    }
+
+    .right-side h1{
+
+        font-size:46px;
+    }
+
+    .about-box p,
+    .contacts p,
+    .info-card p{
+
+        font-size:18px;
+    }
+
+    .skills span{
+
+        width:100%;
+
+        text-align:center;
+    }
+}
